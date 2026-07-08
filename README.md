@@ -15,7 +15,7 @@ Deepfake-Eval-2024. Final Honours Project submission for UTS, Autumn 2026.
 ## Dataset
 
 Deepfake-Eval-2024, downloaded from
-https://huggingface.co/datasets/nuebaek/Deepfake-Eval-2024
+https://huggingface.co/datasets/nuriachandra/Deepfake-Eval-2024
 
 ## Author
 
